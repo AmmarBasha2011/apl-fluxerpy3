@@ -1,20 +1,20 @@
 {
-  "name": "fluxerpy3",
-  "package": "fluxerpy3",
-  "version": "1.0.0",
-  "title": "مكتبة fluxerpy3 — مكتبة fluxerpy3 للغة APL للغة APL",
-  "description": "مكتبة fluxerpy3 للغة APL. كلمات عربية للغة APL تلف حزمة fluxerpy3.",
-  "entry": "fluxerpy3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fluxerpy3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fluxerpy3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fluxerpy3"
+ "name": "fluxerpy3",
+ "package": "fluxerpy3",
+ "version": "1.0.0",
+ "title": "مكتبة fluxerpy3 للغة APL",
+ "description": "مكتبة fluxerpy3 للغة APL. كلمات عربية للغة APL تلف حزمة fluxerpy3.",
+ "entry": "fluxerpy3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fluxerpy3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fluxerpy3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fluxerpy3"
 }
